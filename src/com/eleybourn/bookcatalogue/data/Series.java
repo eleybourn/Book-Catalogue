@@ -49,7 +49,8 @@ public class Series implements Serializable, Utils.ItemWithIdFixup {
 				this.uuid = possibleUuid;
 				name = name.substring(37).trim();
 			}
-		} else {
+		}
+		if (name == null) {
 			name = "";
 		}
         Pattern mPattern = Pattern.compile("^(.*)\\s*\\((.*)\\)\\s*$");
